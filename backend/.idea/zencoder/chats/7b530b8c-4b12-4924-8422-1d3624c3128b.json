@@ -1,0 +1,80 @@
+{
+    "checksum": "df337769bdc46a4fc79a198e986433d616804d6bd8c02cfbcd912adc3f9f6bc0",
+    "data": {
+    "id": "7b530b8c-4b12-4924-8422-1d3624c3128b",
+    "createdAt": 1756594429572,
+    "updatedAt": 1756594429585,
+    "title": "verifique este arquivo",
+    "messages": [
+        {
+            "id": "fc890d45-db6c-4402-b9d2-bce30755a29b",
+            "role": "user",
+            "content": [
+                {
+                    "type": "text",
+                    "text": "verifique este arquivo"
+                }
+            ],
+            "context": {
+                "currentFile": {
+                    "path": "test/app.test.ts",
+                    "fsPath": "C:/WORK/React-Admin-UI-V1/backend/test/app.test.ts",
+                    "sources": [
+                        "opened_tab"
+                    ],
+                    "content": "import request from 'supertest';\n\nimport app from '../src/app';\n\ndescribe('app', () => {\n  it('responds with a not found message', (done) => {\n    request(app)\n      .get('/what-is-this-even')\n      .set('Accept', 'application/json')\n      .expect('Content-Type', /json/)\n      .expect(404, done);\n  });\n});\n\ndescribe('GET /', () => {\n  it('responds with a json message', (done) => {\n    request(app)\n      .get('/')\n      .set('Accept', 'application/json')\n      .expect('Content-Type', /json/)\n      .expect(200, {\n        message: '🦄🌈✨👋🌎🌍🌏✨🌈🦄',\n      }, done);\n  });\n});\n",
+                    "language": "typescript"
+                },
+                "codebaseEnabled": true,
+                "usedRules": [
+                    "zen-rules://user/custom",
+                    "zen-rules://repo/.zencoder/rules/repo.md"
+                ]
+            },
+            "createdAt": 1756594429585,
+            "isInternal": false,
+            "rawContent": {
+                "type": "doc",
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": "verifique este arquivo"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "autoAppliedRules": [
+                {
+                    "name": "User AI Instruction",
+                    "description": "User AI Instruction",
+                    "uri": "zen-rules://user/custom",
+                    "content": "responda sempre em portugues",
+                    "alwaysApply": true
+                },
+                {
+                    "name": "Repository Information Overview",
+                    "description": "Repository Information Overview",
+                    "uri": "zen-rules://repo/.zencoder/rules/repo.md",
+                    "mimeType": "text/markdown",
+                    "content": "\n\n# React Admin Dashboard API\n\n## Resumo\nAPI backend para um painel administrativo React, fornecendo endpoints para gerenciamento de usuários, produtos, pedidos e estatísticas. Construído com Express e TypeScript, este projeto serve como backend para uma interface de administração.\n\n## Estrutura\n- **src/**: Código-fonte principal da aplicação\n  - **api/**: Rotas e controladores da API\n  - **data/**: Dados mockados para a aplicação\n  - **interfaces/**: Definições de tipos TypeScript\n- **test/**: Testes automatizados\n- **public/**: Arquivos estáticos\n\n## Linguagem & Runtime\n**Linguagem**: TypeScript\n**Versão**: ESNext (conforme tsconfig.json)\n**Sistema de Build**: TypeScript Compiler (tsc)\n**Gerenciador de Pacotes**: npm\n\n## Dependências\n**Dependências Principais**:\n- express: ^4.18.2 - Framework web\n- cors: ^2.8.5 - Middleware para CORS\n- dotenv: ^16.3.1 - Carregamento de variáveis de ambiente\n- helmet: ^7.1.0 - Segurança para aplicações Express\n- morgan: ^1.10.0 - Logger de requisições HTTP\n\n**Dependências de Desenvolvimento**:\n- typescript: ^5.3.2\n- ts-node: ^10.9.1\n- nodemon: ^3.0.1\n- jest: ^29.7.0\n- ts-jest: ^29.1.1\n- supertest: ^6.3.3\n- eslint: ^8.54.0\n\n## Build & Instalação\n```bash\n# Instalação de dependências\nnpm install\n\n# Desenvolvimento com hot-reload\nnpm run dev\n\n# Build para produção\nnpm run build\n\n# Iniciar aplicação\nnpm start\n\n# Executar testes\nnpm test\n\n# Verificação de tipos\nnpm run typecheck\n\n# Lint\nnpm run lint\n```\n\n## Deploy\n**Plataforma**: Vercel\n**Configuração**: vercel.json com redirecionamentos para /api\n\n## Testes\n**Framework**: Jest com ts-jest\n**Localização dos Testes**: diretório /test\n**Convenção de Nomenclatura**: *.test.ts\n**Configuração**: jest.config.js\n**Comando de Execução**:\n```bash\nnpm test\n```\n\n## Endpoints Principais\n- **/users**: Lista de usuários\n- **/products**: Lista de produtos\n- **/orders**: Lista de pedidos\n- **/posts**: Lista de posts\n- **/notes**: Notas com funcionalidade de busca\n- **/logs**: Logs do sistema\n- **/api/v1**: API versão 1 com endpoints adicionais",
+                    "alwaysApply": true
+                }
+            ]
+        }
+    ],
+    "isAgent": true,
+    "isNameGenerated": true,
+    "isCustomAgent": false,
+    "isUnitTestsAgent": false,
+    "isE2EAgent": false,
+    "isWebDevAgent": false,
+    "isQnaAgent": false,
+    "isRepoInfoAgent": false,
+    "autoApply": false,
+    "model": "default"
+}
+}
